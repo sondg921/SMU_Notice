@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Mon, 30 Nov 2026 03:58:29 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 15:10:07 +0000</lastBuildDate>
     <item>
       <title>[컴과] [공지] 실습실 등 철야신청 방법 관련 안내</title>
       <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=742696&amp;article.offset=0&amp;articleLimit=10</link>
@@ -19,18 +19,6 @@
       <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=746469&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">컴과_746469</guid>
       <pubDate>Fri, 03 May 2024 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[컴과] 2025학년도 2학기 융합공과대학 선후배이어주기 멘토 모집 안내</title>
-      <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=760236&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">컴과_760236</guid>
-      <pubDate>Fri, 17 Oct 2025 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[컴과] [현장실습·일경험지원팀(서울)] 2025학년도 동계방학 현장실습학기제 참여 학생 모집 안내</title>
-      <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=760534&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">컴과_760534</guid>
-      <pubDate>Thu, 30 Oct 2025 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>[컴과] [교직] 2025학년도 비사범계 교직과정 이수 희망 신청 안내(추가 선발)</title>
@@ -117,12 +105,6 @@
       <pubDate>Mon, 26 Oct 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[컴과] [모집] Intelligent Computing &amp; Security Research Institute 연구원 모집 안내 (석사·박사·학부 연구생)</title>
-      <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=769698&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">컴과_769698</guid>
-      <pubDate>Mon, 26 Oct 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>[컴과] [홍보] 2026학년도 제2학기 졸업생 초청 진로 설명회</title>
       <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=769736&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">컴과_769736</guid>
@@ -153,34 +135,10 @@
       <pubDate>Fri, 06 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[전체] [시바우라공업대학] 시바우라공업대학 GTI 심포지엄 및 JR동일본 글로벌 인재 설명회 안내</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770531&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770531</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[전체] [교육혁신추진팀] 2026-2 캡스톤디자인 만족도 조사 참여 안내</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770500&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770500</guid>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>[전체] [학사운영팀] 2026학년도 동계 계절수업 등록대상 교과목(폐강 교과목) 및 수강료 납부 안내</title>
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770533&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770533</guid>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[전체] [한일문화콘텐츠전공] 2026-2 동계 특별학기 '일본콘텐츠현장답사' 안내</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770555&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770555</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[전체] [시립청소년문화교류센터] 2027 시드니 글로벌 인재양성 프로그램 참가자 모집</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770567&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770567</guid>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>[전체] 2027년 1학기 1차 국가근로장학금 학생 신청기간 안내</title>
@@ -193,12 +151,6 @@
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770568&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770568</guid>
       <pubDate>Mon, 23 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[전체] 2027년 중국 정부 초청 장학생 어학연수 프로그램 참가자 모집 안내</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770634&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770634</guid>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>[전체] [학사운영팀(서울)] 2027학년도 제1학기 진입 미래설계학기(학점)제 신청 안내(~12.11.까지)</title>
@@ -231,6 +183,12 @@
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
+      <title>[전체] [상명소셜임팩트센터 운영팀] 2026학년도 제34기 동계 대학생 재능봉사 캠프 참여자 모집 안내(마감)</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770702&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770702</guid>
+      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
       <title>[전체] 2027학년도 1학기 청년창업농장학금 선발 안내</title>
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770707&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770707</guid>
@@ -258,12 +216,6 @@
       <title>[전체] 2027년 한국장학재단 창업기숙사 입주생 모집 안내</title>
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770689&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770689</guid>
-      <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[전체] [상명소셜임팩트센터 운영팀] 2026학년도 제34기 동계 대학생 재능봉사 캠프 참여자 모집 안내(마감)</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770702&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770702</guid>
       <pubDate>Thu, 26 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
@@ -303,9 +255,39 @@
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[전체] [상명소셜임팩트센터 운영팀] 2026학년도 제34기 동계 대학생 재능봉사 캠프 참여자 추가 모집 안내(n개팀 선착순 21명 까지)</title>
+      <title>[전체] [충북대학교] 2026 모두의 창업 프로젝트 리부트 캠프 모집</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770774&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770774</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] ●한일문화콘텐츠전공 특별학기 '일본어·일본문화현장체험' 안내 (교토&amp;류코쿠대학)</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770776&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770776</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] ●한일문화콘텐츠전공 특별학기 '동아시아도시문화콘텐츠현장연구' 안내 (도쿄) (구 일본콘텐츠현장답사)</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770777&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770777</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [상명소셜임팩트센터 운영팀] 2026학년도 제34기 동계 대학생 재능봉사 캠프 참여자 추가 모집 안내(11/30 17:30 기준 16명접수)</title>
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770752&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770752</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [바이오헬스] 혁신융합대학 2026학년도 2학기 성적공시 안내</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770770&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770770</guid>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [학생상담센터(서울)] (기간연장) 2026학년도 상담 및 프로그램 참여 수기 공모전 안내(장학금 총140만원)</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770773&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770773</guid>
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
