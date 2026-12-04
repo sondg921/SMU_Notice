@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Fri, 04 Dec 2026 05:44:59 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 14:25:13 +0000</lastBuildDate>
     <item>
       <title>[컴과] [공지] 실습실 등 철야신청 방법 관련 안내</title>
       <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=742696&amp;article.offset=0&amp;articleLimit=10</link>
@@ -19,12 +19,6 @@
       <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=746469&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">컴과_746469</guid>
       <pubDate>Fri, 03 May 2024 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[컴과] [교직] 2025학년도 비사범계 교직과정 이수 희망 신청 안내(추가 선발)</title>
-      <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=760931&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">컴과_760931</guid>
-      <pubDate>Wed, 12 Nov 2025 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>[전체] [취업진로지원팀] 청년 어학, 자격시험 응시료 지원사업 안내</title>
@@ -102,6 +96,12 @@
       <title>[컴과] [홍보] 2026학년도 제2학기 졸업생 초청 진로 설명회</title>
       <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=769736&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">컴과_769736</guid>
+      <pubDate>Tue, 27 Oct 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[컴과] [홍보] 2026학년도 제2학기 학과장 간담회</title>
+      <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=769791&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">컴과_769791</guid>
       <pubDate>Tue, 27 Oct 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
@@ -193,18 +193,6 @@
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770739&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770739</guid>
       <pubDate>Fri, 27 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[전체] [충북대학교] 2026 모두의 창업 프로젝트 리부트 캠프 모집</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770774&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770774</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[전체] ●한일문화콘텐츠전공 특별학기 '일본어·일본문화현장체험' 안내 (교토&amp;류코쿠대학)</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770776&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770776</guid>
-      <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
       <title>[전체] ●한일문화콘텐츠전공 특별학기 '동아시아도시문화콘텐츠현장연구' 안내 (도쿄) (구 일본콘텐츠현장답사)</title>
@@ -301,6 +289,24 @@
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770901&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770901</guid>
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [학사운영팀] 미래설계학기(학점)제 학점 인정 기준 안내 (서울캠퍼스)</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770947&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770947</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [SAF KOREA] IES 인턴십프로그램 안내</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770949&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770949</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [계당교양교육원교학팀(서울)] 2026학년도 교양교육 수요자 만족도조사 시행</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770960&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_770960</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
