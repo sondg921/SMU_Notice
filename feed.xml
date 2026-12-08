@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 04:00:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 08 Dec 2026 15:23:25 +0000</lastBuildDate>
     <item>
       <title>[컴과] [공지] 실습실 등 철야신청 방법 관련 안내</title>
       <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=742696&amp;article.offset=0&amp;articleLimit=10</link>
@@ -129,12 +129,6 @@
       <pubDate>Mon, 30 Nov 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[전체] [대외협력팀] 2027학년도 2학기 파견 교환학생 모집(영어권 등)</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770824&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770824</guid>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>[전체] [대외협력팀] 2027학년도 2학기 파견 복수학위생 모집(미국)</title>
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770830&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770830</guid>
@@ -240,6 +234,12 @@
       <title>[전체] 2026학년도 제2학기 기말 강의평가 시행 안내</title>
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=771026&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_771026</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] 전주교육대학교 국가공무원(행정9급) 전입 지방공무원 경력경쟁채용</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=771052&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_771052</guid>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
