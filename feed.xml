@@ -7,7 +7,7 @@
     <docs>http://www.rssboard.org/rss-specification</docs>
     <generator>python-feedgen</generator>
     <language>ko</language>
-    <lastBuildDate>Thu, 10 Dec 2026 22:01:46 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 11:56:07 +0000</lastBuildDate>
     <item>
       <title>[컴과] [공지] 실습실 등 철야신청 방법 관련 안내</title>
       <link>https://cs.smu.ac.kr/cs/community/notice.do?mode=view&amp;articleNo=742696&amp;article.offset=0&amp;articleLimit=10</link>
@@ -171,18 +171,6 @@
       <pubDate>Wed, 02 Dec 2026 00:00:00 +0900</pubDate>
     </item>
     <item>
-      <title>[전체] [취업진로지원팀] 12월 2주차 주간 채용(인턴) 정보</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770905&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770905</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
-      <title>[전체] 제17회 DB보험금융공모전</title>
-      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770908&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
-      <guid isPermaLink="false">전체_770908</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0900</pubDate>
-    </item>
-    <item>
       <title>[전체] 2027년 협성장학생 선발 계획 알림</title>
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=770909&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_770909</guid>
@@ -265,6 +253,30 @@
       <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=771100&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
       <guid isPermaLink="false">전체_771100</guid>
       <pubDate>Thu, 10 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [계당교양교육원교학팀] 2026학년도 동계 계절수업 한양대학교 컨소시엄 교과목 수강 안내</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=771117&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_771117</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [학사운영팀(서울) 2026학년도 동계 특별학기 시행 및 수강신청 기간 안내</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=771118&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_771118</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [앵커사업팀] 2026 충남 앵커사업 신규 기술창업 기업 사업화 지원 안내</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=771132&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_771132</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
+    </item>
+    <item>
+      <title>[전체] [의사소통능력개발센터(서울)] 2026학년도 2학기 의사소통역량함양 우수사례 성과공유 안내</title>
+      <link>https://www.smu.ac.kr/kor/life/notice.do?mode=view&amp;articleNo=771135&amp;srCampus=smu&amp;article.offset=0&amp;articleLimit=10</link>
+      <guid isPermaLink="false">전체_771135</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0900</pubDate>
     </item>
   </channel>
 </rss>
